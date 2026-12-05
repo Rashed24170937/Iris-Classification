@@ -44,5 +44,6 @@ Precision, recall and F1 are macro averages.
 Python, Pandas, NumPy, scikit-learn, Seaborn, Matplotlib
 
 ## Author
-Rashed Al Hasan, Computer Science & Engineering undergraduate, Hangzhou Dianzi University
+Rashed Al Hasan, Computer Science & Engineering undergraduate, 
+Hangzhou Dianzi University
 GitHub: https://github.com/Rashed24170937
